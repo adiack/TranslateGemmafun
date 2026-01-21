@@ -1,3 +1,29 @@
+"""
+TranslateGemma Demo Application
+-------------------------------
+
+A Gradio-based interface for the TranslateGemma model suite, demonstrating:
+1. Bidirectional text translation (focusing on African languages).
+2. Zero-shot image translation.
+3. Multimodal guided extraction and translation using Gemma 3.
+
+Models:
+- Translation: google/translategemma-4b-it
+- Vision/Extraction: google/gemma-3-4b-it
+
+Usage:
+    python demoapp.py
+
+Requirements:
+    - transformers>=4.48.0
+    - torch
+    - gradio
+    - bitsandbytes (optional, for quantization)
+    - accelerate
+
+"""
+
+
 import gradio as gr
 import torch
 from transformers import AutoTokenizer, AutoModelForImageTextToText, BitsAndBytesConfig, AutoProcessor
