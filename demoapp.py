@@ -20,7 +20,7 @@ Requirements:
     - gradio
     - bitsandbytes (optional, for quantization)
     - accelerate
-
+Most of the code is Gemini-CLI generated. 
 """
 
 
